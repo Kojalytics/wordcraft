@@ -1,16 +1,24 @@
 name: Kojalytics publish
 
-# Publishes a DRAFT release to customers, started by hand (Actions › Kojalytics publish › Run
-# workflow). It builds the Windows MSI again from the draft's commit, this time signed
+# Publishes the Windows build of a release to customers: after the owner's "Ja"
+# (kojalytics-approve.yml), or started by hand (Actions › Kojalytics publish › Run workflow). The
+# release is a pre-release that so far only macOS gets (published right after its build, free), or a
+# draft. It builds the Windows MSI again from the release's commit, this time signed
 # (kojalytics-windows.yml with `sign`; without signing secrets it stays unsigned), puts it in the
-# draft with a new SHA256SUMS.txt, and then publishes the draft. Windows signatures are paid per
-# signature, so this is the only place that signs: drafts and pull requests stay unsigned.
+# release with a new SHA256SUMS.txt, and then makes it the latest release for everyone. Windows
+# signatures are paid per signature, so this is the only place that signs: pre-releases, drafts and
+# pull requests stay unsigned.
 
 on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Draft to publish, e.g. v1.2.3 (empty: the newest draft)"
+        description: "Release to publish for Windows, e.g. v1.2.3 (empty: the newest pre-release or draft)"
+        type: string
+        default: ""
+  workflow_call:
+    inputs:
+      tag:
         type: string
         default: ""
 
@@ -35,16 +43,16 @@ jobs:
         run: |
           set -euo pipefail
           releases=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=50")
-          [ -n "$TAG" ] || TAG=$(printf '%s' "$releases" | jq -r '[.[] | select(.draft)][0].tag_name // empty')
-          [ -n "$TAG" ] || { echo "::error::There is no draft release to publish."; exit 1; }
+          [ -n "$TAG" ] || TAG=$(printf '%s' "$releases" | jq -r '[.[] | select(.draft or .prerelease)][0].tag_name // empty')
+          [ -n "$TAG" ] || { echo "::error::There is no pre-release or draft to publish."; exit 1; }
           release=$(printf '%s' "$releases" | jq -c --arg t "$TAG" '[.[] | select(.tag_name == $t)][0] // empty')
           [ -n "$release" ] || { echo "::error::There is no release $TAG."; exit 1; }
-          [ "$(printf '%s' "$release" | jq -r .draft)" = true ] || { echo "::error::$TAG is already published."; exit 1; }
+          [ "$(printf '%s' "$release" | jq -r '.draft or .prerelease')" = true ] || { echo "::error::$TAG is already published for everyone."; exit 1; }
           sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/$(printf '%s' "$release" | jq -r .target_commitish)" -q .sha)
           # Read the whole file first: `grep -m1` in a pipe can close it early, and pipefail then fails the step.
           cargo=$(gh api "repos/$GITHUB_REPOSITORY/contents/Cargo.toml?ref=$sha" -q .content | base64 -d)
           version=$(awk -F'"' '/^version = "/ { print $2; exit }' <<<"$cargo")
-          [ "v$version" = "$TAG" ] || { echo "::error::The draft $TAG points at $sha, which is version $version."; exit 1; }
+          [ "v$version" = "$TAG" ] || { echo "::error::The release $TAG points at $sha, which is version $version."; exit 1; }
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
           echo "publishing $TAG from $sha"
@@ -71,5 +79,5 @@ jobs:
           for kind in -macos-universal.dmg -windows-x64.msi; do
             printf '%s\n' "$assets" | grep -q -- "$kind\$" || { echo "::error::$TAG has no *$kind"; exit 1; }
           done
-          gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --draft=false --latest
+          gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --draft=false --prerelease=false --latest
           echo "published $TAG: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG"

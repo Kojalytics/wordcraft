@@ -1,9 +1,10 @@
 name: Kojalytics release
 
 # Builds the universal macOS DMG, signs it with Kojalytics' Developer ID, notarizes it with Apple and
-# puts it in a DRAFT release with SHA256SUMS.txt (the Kojalytics Launcher installs from there and
-# checks the checksum). Then kojalytics-windows.yml adds the (unsigned) Windows MSI to the same draft
-# and rewrites SHA256SUMS.txt. kojalytics-publish.yml signs the Windows build and publishes the draft.
+# publishes it as a pre-release with SHA256SUMS.txt: Mac customers get it through the Kojalytics
+# Launcher right away (free), which checks the checksum. Then kojalytics-windows.yml builds and
+# install-tests the Windows MSI unsigned, and kojalytics-ask.yml asks the owner by email whether to
+# sign it (paid per signature); their "Ja" publishes it for Windows too (kojalytics-approve.yml).
 # Runs only when started by hand or for a pushed version tag (v1.2.3).
 # Uses only code in this repository plus actions pinned to commits.
 
@@ -19,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: kojalytics-release-${{ github.ref }}
@@ -30,6 +32,8 @@ jobs:
     runs-on: ${{ inputs.runner || 'macos-15' }}
     # A new Apple developer account's first notarizations can take hours.
     timeout-minutes: 360
+    outputs:
+      tag: ${{ steps.mac.outputs.tag }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -52,7 +56,8 @@ jobs:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: bash packaging/macos/package.sh --arch universal
 
-      - name: Draft release
+      - name: Publish for macOS
+        id: mac
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -65,14 +70,23 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" ./*.dmg SHA256SUMS.txt --clobber
           else
-            gh release create "$tag" ./*.dmg SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title "$tag" \
-              --notes "Kojalytics build $tag for macOS (Apple Silicon and Intel) and Windows."
+            # A pre-release: the launcher's feed gives it to Macs only, until Windows is approved.
+            gh release create "$tag" ./*.dmg SHA256SUMS.txt --prerelease --target "$GITHUB_SHA" --title "${{ vars.KOJA_APP_NAME }} ${tag#v}" \
+              --notes "Signed and notarized macOS build (universal: Apple Silicon and Intel). Published by Kojalytics."
           fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
+  # The Windows build, unsigned (free): asked about only once it installs.
   windows:
     needs: macos
     uses: ./.github/workflows/kojalytics-windows.yml
     with:
       ref: ${{ github.sha }}
-      release: true
+      release: false
     secrets: inherit
+
+  ask:
+    needs: [macos, windows]
+    uses: ./.github/workflows/kojalytics-ask.yml
+    with:
+      tag: ${{ needs.macos.outputs.tag }}
