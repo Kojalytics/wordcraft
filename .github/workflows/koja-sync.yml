@@ -116,7 +116,11 @@ jobs:
         run: |
           dmg=$(ls *-macos-universal.dmg | head -1)
           version=$(printf '%s' "$dmg" | sed -E 's/^.*-([0-9][0-9.]*)-macos-universal\.dmg$/\1/')
-          for i in 1 2 3 4 5 6; do xcrun stapler validate "$dmg" && break; [ $i = 6 ] && echo "::warning::stapler validate kept failing (Apple network); package.sh already stapled"; sleep $((i * 20)); done
+          # Customers get it at once: only a build signed with Kojalytics' Developer ID and notarized by
+          # Apple goes out (without the Apple secrets the DMG is ad-hoc signed, and macOS would refuse it).
+          sig=$(codesign -dv --verbose=2 "$dmg" 2>&1 || true)
+          grep -q "Authority=Developer ID Application" <<<"$sig" || { echo "::error::$dmg is not signed with the Developer ID: check this repo's Apple secrets. Nothing was published."; exit 1; }
+          for i in 1 2 3 4 5 6; do xcrun stapler validate "$dmg" >/dev/null && break; [ $i = 6 ] && { echo "::error::$dmg has no notarization ticket. Nothing was published."; exit 1; }; sleep $((i * 20)); done
           shasum -a 256 "$dmg" > SHA256SUMS.txt
           # A pre-release: the launcher's feed gives it to Macs only, until Windows is approved.
           gh release create "v$version" "$dmg" SHA256SUMS.txt -R "$GITHUB_REPOSITORY" --prerelease --target "$(git rev-parse HEAD)" \
