@@ -4,12 +4,12 @@
 #              columns, and a trailing … in one needs one in the other.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean-room: written from the meaning of WordKoja's English labels in standard Dutch.
+# Clean-room: written from the meaning of Koja Write's English labels in standard Dutch.
 	(no suggestions)	(geen suggesties)
 	1.5 Line Spacing	Regelafstand 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Een gratis, open source-tekstverwerker die volledig van scratch in Rust is geschreven.\nOnderdeel van de Crafting Apps van het team van Kojalytics.
 	About	Over
-	About WordKoja	Over WordKoja
+	About Koja Write	Over Koja Write
 	Accept	Accepteren
 	Accept All Changes	Alle wijzigingen accepteren
 	Accept This Change	Deze wijziging accepteren
@@ -390,7 +390,7 @@
 	Link to Previous	Koppelen aan vorige
 	Links	Koppelingen
 	Location: {path}	Locatie: {path}
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team en de WordKoja-bijdragers.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team en de Koja Write-bijdragers.
 	Macros	Macro's
 	Mailings	Mailings
 	Manage Sources	Bronnen beheren
@@ -796,7 +796,7 @@
 	Word Right	Woord rechts
 	Word document (*.docx)	Word-document (*.docx)
 	WordArt	WordArt
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	Woorden
 	Words only	Alleen woorden
 	Wrap Text	Tekstterugloop
@@ -864,7 +864,7 @@
 	Stopped	Gestopt
 	Speed	Snelheid
 	Normal speed	Normale snelheid
-	AutoSave documents you have saved in WordKoja	AutoSave voor documenten die je in WordKoja hebt opgeslagen
+	AutoSave documents you have saved in Koja Write	AutoSave voor documenten die je in Koja Write hebt opgeslagen
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	AutoSave is mislukt: {error}. Sla het document op om automatisch opslaan weer in te schakelen.
 	Couldn't download {name}: {error}	Kan {name} niet downloaden: {error}
 	Do you want to save changes to {name}?	Wil je de wijzigingen in {name} opslaan?
@@ -1086,7 +1086,7 @@
 	Glow Colors	Schijnselkleuren
 	Hide from style lists	Verbergen in stijlenlijsten
 	Indents and Spacing	Inspringen en afstand
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Bewaar het wachtwoord op een veilige plek: zonder het kan niemand, ook WordKoja niet, het document openen. Laat beide vakjes leeg om het wachtwoord te verwijderen.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Bewaar het wachtwoord op een veilige plek: zonder het kan niemand, ook Koja Write niet, het document openen. Laat beide vakjes leeg om het wachtwoord te verwijderen.
 	Line breaking	Regeleinde
 	Linked style (paragraph and character)	Gekoppelde stijl (alinea en teken)
 	Manage Styles	Stijlen beheren
@@ -1704,7 +1704,7 @@
 	Beginning of Word	Begin van woord
 	Blue:	Blauw:
 	Border lines	Randlijnen
-	Browse in WordKoja…	Bladeren in WordKoja…
+	Browse in Koja Write…	Bladeren in Koja Write…
 	Building Block Gallery Content Control	Inhoudsbesturingselement galerij bouwstenen
 	Can't be deleted	Kan niet worden verwijderd
 	Capitalize first letter of sentences	De eerste letter van zinnen hoofdletter maken
@@ -1878,7 +1878,7 @@
 	Only comments can be added, except in regions marked editable.	Er kunnen alleen opmerkingen worden toegevoegd, behalve in gebieden die als bewerkbaar zijn gemarkeerd.
 	Only form fields can be filled in.	Alleen formuliervelden kunnen worden ingevuld.
 	Only the allowed styles can be applied.	Alleen de toegestane stijlen kunnen worden toegepast.
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Een bestand openen met de eigen browser van WordKoja wanneer het systeembestandsdialoogvenster niet verschijnt.
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Een bestand openen met de eigen browser van Koja Write wanneer het systeembestandsdialoogvenster niet verschijnt.
 	Ordinals (1st) as superscript	Ordinalen (1st) als superscript
 	Organizer	Organizer
 	Organizer…	Organizer…
@@ -2007,7 +2007,7 @@
 	The document is read only, except for regions marked editable.	Het document is alleen-lezen, behalve de gedeelten die als bewerkbaar zijn gemarkeerd.
 	The password is optional; without it anyone can stop the protection.	Het wachtwoord is optioneel; zonder wachtwoord kan iedereen de beveiliging opheffen.
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	De printer, dubbelzijdig afdrukken en pagina's per vel worden in dat dialoogvenster gekozen.
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Het systeemvenster voor bestanden is niet beschikbaar, dus toont WordKoja het eigen venster. Installeer een portaal voor bestandskiezer (zoals xdg-desktop-portal-gtk) of zenity om het systeemvenster te krijgen.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Het systeemvenster voor bestanden is niet beschikbaar, dus toont Koja Write het eigen venster. Installeer een portaal voor bestandskiezer (zoals xdg-desktop-portal-gtk) of zenity om het systeemvenster te krijgen.
 	These marks show even when Show/Hide ¶ is off.	Deze tekens worden ook weergegeven als „¶ weergeven/verbergen” uit staat.
 	This document	Dit document
 	This folder can't be read: {error}	Kan deze map niet worden gelezen: {error}
@@ -2050,15 +2050,15 @@
 	Undo 1 Action	1 actie ongedaan maken
 	Undo {n} Actions	{n} acties ongedaan maken
 	Start-up	Opstarten
-	Show the Start screen when WordKoja starts	Het startscherm tonen wanneer WordKoja start
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aan: WordKoja opent Bestand › Start met een leeg document, de sjablonen en je recente documenten. Uit: er wordt een leeg document geopend.
-	Couldn't make WordKoja the default: {error}	Kan WordKoja niet de standaardapp maken: {error}
-	In Default apps, choose WordKoja for the document types you want it to open.	Kies in Standaardapps WordKoja voor de documenttypen die je ermee wilt openen.
-	Make WordKoja the default for Word documents…	WordKoja de standaardapp maken voor Word-documenten…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	Opent voortaan .docx-, .doc-, .rtf- en .odt-bestanden en Word-sjablonen met WordKoja.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Opent Instellingen › Standaardapps, waar je WordKoja kiest voor .docx en de andere documenttypen.
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Om Word-documenten standaard met WordKoja te openen: selecteer er een in Finder, kies Bestand › Info, selecteer WordKoja bij Open met en klik daarna op Alles wijzigen.
-	WordKoja is now the default app for Word documents.	WordKoja is nu de standaardapp voor Word-documenten.
+	Show the Start screen when Koja Write starts	Het startscherm tonen wanneer Koja Write start
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aan: Koja Write opent Bestand › Start met een leeg document, de sjablonen en je recente documenten. Uit: er wordt een leeg document geopend.
+	Couldn't make Koja Write the default: {error}	Kan Koja Write niet de standaardapp maken: {error}
+	In Default apps, choose Koja Write for the document types you want it to open.	Kies in Standaardapps Koja Write voor de documenttypen die je ermee wilt openen.
+	Make Koja Write the default for Word documents…	Koja Write de standaardapp maken voor Word-documenten…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	Opent voortaan .docx-, .doc-, .rtf- en .odt-bestanden en Word-sjablonen met Koja Write.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Opent Instellingen › Standaardapps, waar je Koja Write kiest voor .docx en de andere documenttypen.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Om Word-documenten standaard met Koja Write te openen: selecteer er een in Finder, kies Bestand › Info, selecteer Koja Write bij Open met en klik daarna op Alles wijzigen.
+	Koja Write is now the default app for Word documents.	Koja Write is nu de standaardapp voor Word-documenten.
 	Numerals:	Cijfers:
 	Numerals	Cijfers
 	Hindi	Hindi
@@ -2447,7 +2447,7 @@ preview	Title	Titel
 	Hidden bookmarks	Verborgen bladwijzers
 	Sort by:	Sorteren op:
 	{language} (no dictionary)	{language} (geen woordenboek)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Er is geen spellingwoordenboek voor {language} geïnstalleerd, dus de spelling wordt niet gecontroleerd. WordKoja zoekt het Hunspell-woordenboek {name} in de map WORDCRAFT_DICTIONARIES en op de gebruikelijke systeemlocaties.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Er is geen spellingwoordenboek voor {language} geïnstalleerd, dus de spelling wordt niet gecontroleerd. Koja Write zoekt het Hunspell-woordenboek {name} in de map WORDCRAFT_DICTIONARIES en op de gebruikelijke systeemlocaties.
 	Narrow  {size} all	Smal  {size} rondom
 	Normal  {size} all	Normaal  {size} rondom
 	Type Character Code	Tekencode typen
@@ -2530,7 +2530,7 @@ preview	Title	Titel
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordKoja keeps your documents offline.	Onderzoeker heeft een onlinedienst nodig; WordKoja houdt je documenten offline.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Onderzoeker heeft een onlinedienst nodig; Koja Write houdt je documenten offline.
 	These settings will be used for new documents.	Deze instellingen worden gebruikt voor nieuwe documenten.
 	can't split at the first row	kan niet splitsen op de eerste rij
 	select two or more cells to merge	selecteer twee of meer cellen om samen te voegen

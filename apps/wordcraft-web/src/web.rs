@@ -75,6 +75,12 @@ pub fn start() {
                         app.session.set_document(doc);
                     }
                     let prefs = crate::prefs::PrefsSync::new(stored);
+                    // A phone (Kojalytics): the interface a little smaller while its size is Auto,
+                    // and pages at Page Width. Neither is saved; View › Zoom changes the page's.
+                    if crate::phone::is_phone() {
+                        app.auto_zoom = crate::phone::zoom();
+                        let _ = app.run("view.pageWidth", serde_json::json!({}));
+                    }
                     // No document to show: start on File › Home, as the desktop app does (#766).
                     if !sample {
                         app.start_screen();
@@ -86,7 +92,7 @@ pub fn start() {
         if let Some(el) = document.get_element_by_id(LOADING_ID) {
             match result {
                 Ok(()) => el.remove(),
-                Err(e) => el.set_inner_html(&format!("<p>WordKoja failed to start: {e:?}</p><p>A browser with WebGPU or WebGL2 is required.</p>")),
+                Err(e) => el.set_inner_html(&format!("<p>Koja Write failed to start: {e:?}</p><p>A browser with WebGPU or WebGL2 is required.</p>")),
             }
         }
     });

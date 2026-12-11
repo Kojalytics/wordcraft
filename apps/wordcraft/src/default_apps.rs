@@ -84,7 +84,7 @@ mod windows {
 
     /// Settings › Default apps, on the page of the app registered as `WordKoja` under
     /// `HKLM\Software\RegisteredApplications` (the MSI writes it).
-    const SETTINGS_URI: &str = "ms-settings:defaultapps?registeredAppMachine=WordKoja";
+    const SETTINGS_URI: &str = "ms-settings:defaultapps?registeredAppMachine=Koja Write";
 
     pub(super) fn open_default_apps() -> Result<DefaultApp, String> {
         open::that_detached(SETTINGS_URI).map_err(|e| format!("couldn't open Settings: {e}"))?;
@@ -106,7 +106,7 @@ mod xdg {
     pub(super) fn make_default() -> Result<DefaultApp, String> {
         if std::env::var_os("FLATPAK_ID").is_some() || std::path::Path::new("/.flatpak-info").exists() {
             return Err(
-                "the Flatpak sandbox can't change default apps; choose WordKoja under Open With in your file manager or system settings".into()
+                "the Flatpak sandbox can't change default apps; choose Koja Write under Open With in your file manager or system settings".into()
             );
         }
         let var = |k: &str| std::env::var(k).ok();

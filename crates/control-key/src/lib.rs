@@ -81,7 +81,7 @@ mod tests {
     fn settings_dir_is_the_apps_folder() {
         if let Some(d) = settings_dir() {
             let name = d.file_name().and_then(|n| n.to_str()).unwrap_or("");
-            assert!(name == "wordcraft" || name == "WordKoja", "{}", d.display());
+            assert!(name == "wordcraft" || name == "Koja Write", "{}", d.display());
         }
     }
 }

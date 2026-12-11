@@ -1,6 +1,6 @@
 # Ukrainian (uk) interface catalog. Columns, separated by a TAB:
 #   context <TAB> English source <TAB> translation
-#   context    empty (WordKoja uses no contexts yet)
+#   context    empty (Koja Write uses no contexts yet)
 #   source     the English text exactly as in the code (tl!(...), ribbon labels, command labels)
 #   escapes    \n  \t  \\ inside a column. `{name}` placeholders must appear in both columns,
 #              and a trailing "…" in one needs one in the other.
@@ -8,15 +8,15 @@
 #
 # Clean room: translated from the meaning of the English labels in this repository.
 # No Microsoft Word or other product localisation was consulted or copied.
-# Product, format and technology names (WordKoja, PDF, Markdown, MCP …) stay in Latin letters.
-# Author: @dmatviichuk with Codex; licensed MIT OR Apache-2.0, like WordKoja.
+# Product, format and technology names (Koja Write, PDF, Markdown, MCP …) stay in Latin letters.
+# Author: @dmatviichuk with Codex; licensed MIT OR Apache-2.0, like Koja Write.
 
 	(no style)	(без стилю)
 	(no suggestions)	(немає пропозицій)
 	1.5 Line Spacing	Міжрядковий інтервал 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Безкоштовний текстовий процесор із відкритим кодом, написаний з нуля мовою Rust.\nЧастина Crafting Apps від команди Kojalytics.
 	About	Про програму
-	About WordKoja	Про WordKoja
+	About Koja Write	Про Koja Write
 	Accept	Прийняти
 	Accept All Changes	Прийняти всі зміни
 	Accept This Change	Прийняти цю зміну
@@ -292,7 +292,7 @@
 	Copy	Копіювати
 	Copy Formatting	Копіювати форматування
 	Corrections	Виправлення
-	Couldn't make WordKoja the default: {error}	Не вдалося зробити WordKoja типовою програмою: {error}
+	Couldn't make Koja Write the default: {error}	Не вдалося зробити Koja Write типовою програмою: {error}
 	Count words in text boxes and notes	Рахувати слова в текстових полях і виносках
 	Cover Page	Титульна сторінка
 	Create	Створити
@@ -330,15 +330,15 @@
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Перетягніть прямокутник, щоб намалювати таблицю, або лінію через клітинки, щоб їх розділити. Esc завершує.
 	Draw Table	Намалювати таблицю
 	Edit Comment	Редагувати коментар
-	In Default apps, choose WordKoja for the document types you want it to open.	У програмах за замовчуванням виберіть WordKoja для типів документів, які він має відкривати.
+	In Default apps, choose Koja Write for the document types you want it to open.	У програмах за замовчуванням виберіть Koja Write для типів документів, які він має відкривати.
 	Left Margin	Ліве поле
 	Indents and Spacing	Відступи й інтервали
 	Line breaking	Розрив рядків
-	Make WordKoja the default for Word documents…	Зробити WordKoja типовою програмою для документів Word…
+	Make Koja Write the default for Word documents…	Зробити Koja Write типовою програмою для документів Word…
 	More templates →	Більше шаблонів →
 	No templates match your search.	Немає шаблонів, що відповідають пошуку.
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	Відтепер файли .docx, .doc, .rtf, .odt і шаблони Word відкриватимуться у WordKoja.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Відкриває Параметри › Програми за замовчуванням, де ви вибираєте WordKoja для .docx та інших типів документів.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	Відтепер файли .docx, .doc, .rtf, .odt і шаблони Word відкриватимуться у Koja Write.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Відкриває Параметри › Програми за замовчуванням, де ви вибираєте Koja Write для .docx та інших типів документів.
 	Reopen	Відкрити знову
 	Right Margin	Праве поле
 	Distribute letters	Розподілити літери
@@ -348,8 +348,8 @@
 	Right (vertical)	Праворуч (вертикально)
 	Ruby text:	Текст рубі:
 	Search for templates	Пошук шаблонів
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Щоб документи Word типово відкривалися у WordKoja: виберіть документ у Finder, оберіть Файл › Отримати інфо, виберіть WordKoja у розділі «Відкривати за допомогою» і натисніть «Змінити все».
-	WordKoja is now the default app for Word documents.	WordKoja тепер типова програма для документів Word.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Щоб документи Word типово відкривалися у Koja Write: виберіть документ у Finder, оберіть Файл › Отримати інфо, виберіть Koja Write у розділі «Відкривати за допомогою» і натисніть «Змінити все».
+	Koja Write is now the default app for Word documents.	Koja Write тепер типова програма для документів Word.
 	development build	Збірка для розробки
 	Diagonal	Діагональ
 	Diamond	Ромб
@@ -538,7 +538,7 @@
 	Landscape	Альбомна
 	Language	Мова
 	{language} (no dictionary)	{language} (немає словника)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Орфографічний словник для мови «{language}» не встановлено, тому текст не перевіряється. WordKoja шукає словник Hunspell {name} у теці WORDCRAFT_DICTIONARIES та в звичайних системних розташуваннях.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Орфографічний словник для мови «{language}» не встановлено, тому текст не перевіряється. Koja Write шукає словник Hunspell {name} у теці WORDCRAFT_DICTIONARIES та в звичайних системних розташуваннях.
 	Lasso	Ласо
 	Last Column	Останній стовпець
 	Last commit	Останній коміт
@@ -585,7 +585,7 @@
 	Merge Formatting	Об'єднати форматування
 	Merged PRs	Об'єднані PR
 	Mirrored	Дзеркальні
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Авторські права (c) 2026 команди Kojalytics і учасників WordKoja.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Авторські права (c) 2026 команди Kojalytics і учасників Koja Write.
 	Moderate	Помірні
 	Modify Style	Змінити стиль
 	Modify…	Змінити…
@@ -1007,7 +1007,7 @@
 	Word Left	На слово ліворуч
 	Word Right	На слово праворуч
 	WordArt	WordArt
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	Слова
 	Words only	Лише слова
 	Wrap Text	Обтікання текстом
@@ -1070,7 +1070,7 @@
 	Stopped	Зупинено
 	Speed	Швидкість
 	Normal speed	Звичайна швидкість
-	AutoSave documents you have saved in WordKoja	Автоматично зберігати документи, збережені у WordKoja
+	AutoSave documents you have saved in Koja Write	Автоматично зберігати документи, збережені у Koja Write
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Не вдалося виконати автозбереження: {error}. Збережіть документ, щоб знову ввімкнути автозбереження.
 	Couldn't download {name}: {error}	Не вдалося завантажити {name}: {error}
 	Do you want to save changes to {name}?	Зберегти зміни в {name}?
@@ -1378,7 +1378,7 @@
 	The document will be saved with a password. Save it to protect it.	Документ буде збережено з паролем. Збережіть його, щоб захистити.
 	The password is removed. Save the document to keep the change.	Пароль видалено. Збережіть документ, щоб зберегти зміну.
 	The passwords don't match.	Паролі не збігаються.
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Зберігайте пароль у надійному місці: без нього ніхто, зокрема WordKoja, не зможе відкрити документ. Залиште обидва поля порожніми, щоб видалити пароль.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Зберігайте пароль у надійному місці: без нього ніхто, зокрема Koja Write, не зможе відкрити документ. Залиште обидва поля порожніми, щоб видалити пароль.
 
 # Interface text routed through translation (#313)
 	Align Top Left	Вирівняти вгорі ліворуч
@@ -1787,7 +1787,7 @@
 	Word document	Документ Word
 	All files	Усі файли
 	Recipient lists	Списки одержувачів
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Системне діалогове вікно файлів недоступне, тож WordKoja показує власне. Щоб отримати системне вікно, установіть портал вибору файлів (наприклад, xdg-desktop-portal-gtk) або zenity.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Системне діалогове вікно файлів недоступне, тож Koja Write показує власне. Щоб отримати системне вікно, установіть портал вибору файлів (наприклад, xdg-desktop-portal-gtk) або zenity.
 	Up one level	На рівень вище
 	Home folder	Домашня тека
 	{name} wasn't found.	{name} не знайдено.
@@ -1795,8 +1795,8 @@
 	This folder can't be read: {error}	Не вдається прочитати цю теку: {error}
 	Showing the first {count} items.	Показано лише перші елементи: {count}.
 	File name:	Ім'я файлу:
-	Browse in WordKoja…	Огляд у WordKoja…
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Відкрити файл власним оглядачем WordKoja, коли системне діалогове вікно файлів не з'являється.
+	Browse in Koja Write…	Огляд у Koja Write…
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Відкрити файл власним оглядачем Koja Write, коли системне діалогове вікно файлів не з'являється.
 	Hide White Space	Приховати порожній простір
 	All pages	Усі сторінки
 	Current page	Поточна сторінка
@@ -2180,8 +2180,8 @@
 	Number only, without the label's words	Лише номер, без слів мітки
 	Add whether it is above or below	Додавати, вище він чи нижче
 	Start-up	Запуск
-	Show the Start screen when WordKoja starts	Показувати початковий екран під час запуску WordKoja
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Увімкнено: WordKoja відкривається на сторінці Файл › Основне з порожнім документом, шаблонами та нещодавніми документами. Вимкнено: відкривається порожній документ.
+	Show the Start screen when Koja Write starts	Показувати початковий екран під час запуску Koja Write
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Увімкнено: Koja Write відкривається на сторінці Файл › Основне з порожнім документом, шаблонами та нещодавніми документами. Вимкнено: відкривається порожній документ.
 	Copy to	Копіювати до
 
 # Document naming and account controls.
@@ -2212,7 +2212,7 @@
 	{name}   {height} × {width} mm	{name}   {height} × {width} мм
 	{width} × {height} mm	{width} × {height} мм
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordKoja keeps your documents offline.	Досліднику потрібна онлайн-служба, а WordKoja працює з документами без підключення до інтернету.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Досліднику потрібна онлайн-служба, а Koja Write працює з документами без підключення до інтернету.
 	These settings will be used for new documents.	Ці параметри використовуватимуться для нових документів.
 	can't split at the first row	не можна розділити таблицю на першому рядку
 	select two or more cells to merge	виділіть дві або більше клітинок, щоб об'єднати їх

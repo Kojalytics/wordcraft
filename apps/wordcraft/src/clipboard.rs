@@ -115,7 +115,7 @@ pub fn picture() -> Option<ClipboardPicture> {
         Err(arboard::Error::ConversionFailure) => Some(
             platform::encoded_picture()
                 .map(ClipboardPicture::Encoded)
-                .unwrap_or_else(|| ClipboardPicture::Unreadable("WordKoja can't decode its format".into())),
+                .unwrap_or_else(|| ClipboardPicture::Unreadable("Koja Write can't decode its format".into())),
         ),
         Err(e) => {
             log::warn!("clipboard picture: {e}");

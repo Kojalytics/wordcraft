@@ -18,7 +18,7 @@ const INVALID_PARAMS: i64 = -32602;
 const INTERNAL_ERROR: i64 = -32603;
 const RESOURCE_NOT_FOUND: i64 = -32002;
 
-const INSTRUCTIONS: &str = "WordKoja is a word processor (a Microsoft Word clone). Every action is a command: find ids and \
+const INSTRUCTIONS: &str = "Koja Write is a word processor (a Microsoft Word clone). Every action is a command: find ids and \
 parameters with list_commands and run them with execute (or several with batch). Positions are \
 {story:\"body\", path:[block,(row,cell,block)...], off:byteOffset}. Typical flow: new_document → type_text \
 \"Hello\" → execute text.newParagraph → execute para.style {style:\"Heading 1\"} → select_text {text:\"Hello\"} → \
@@ -133,7 +133,7 @@ impl Server {
                 Ok(json!({
                     "protocolVersion": version,
                     "capabilities": {"tools": {}, "resources": {}},
-                    "serverInfo": {"name": "wordcraft", "title": "WordKoja", "version": env!("CARGO_PKG_VERSION"), "websiteUrl": "https://www.kojalytics.com/koja-apps"},
+                    "serverInfo": {"name": "wordcraft", "title": "Koja Write", "version": env!("CARGO_PKG_VERSION"), "websiteUrl": "https://www.kojalytics.com/koja-apps"},
                     "instructions": format!(
                         "{INSTRUCTIONS} Backend: {}. Links: https://www.kojalytics.com/koja-apps · https://github.com/Kojalytics/wordcraft",
                         self.backend.describe()

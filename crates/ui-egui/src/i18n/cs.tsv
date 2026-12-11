@@ -10,7 +10,7 @@
 # Clean room: every entry was written from the plain meaning of the English label in ordinary
 # Czech computing and typography vocabulary. No Microsoft Word (or other product) localisation,
 # string table or translated UI was consulted or copied; add entries the same way.
-# Product, format and technology names (WordKoja, PDF, Markdown, MCP …) stay in Latin letters.
+# Product, format and technology names (Koja Write, PDF, Markdown, MCP …) stay in Latin letters.
 # Counts use count-neutral wording (`Počet slov: 21`), so no plural forms are needed.
 
 	(All)	(Vše)
@@ -31,7 +31,7 @@
 	A password is required to open this document.	K otevření tohoto dokumentu je vyžadováno heslo.
 	A table of contents	Obsah
 	About	O aplikaci
-	About WordKoja	O aplikaci WordKoja
+	About Koja Write	O aplikaci Koja Write
 	Accent	Diakritika
 	Accept	Přijmout
 	Accept All Changes	Přijmout všechny změny
@@ -112,7 +112,7 @@
 	Automatic Table 1 (3 levels)	Automatický obsah 1 (3 úrovně)
 	Automatic Table 2 (2 levels)	Automatický obsah 2 (2 úrovně)
 	AutoSave	Automatické ukládání
-	AutoSave documents you have saved in WordKoja	Automaticky ukládat dokumenty uložené ve WordKojau
+	AutoSave documents you have saved in Koja Write	Automaticky ukládat dokumenty uložené ve Koja Write-u
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Automatické ukládání selhalo: {error}. Uložením dokumentu automatické ukládání znovu zapnete.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Automatické ukládání není v prohlížeči dostupné, protože nemůže zapisovat do vašich souborů. Příkaz Uložit stáhne kopii.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	Automatické ukládání podporuje pouze soubory .docx, .odt a .rtf; formát {name} nedokáže zachovat veškeré formátování. Pro zapnutí automatického ukládání uložte dokument jako .docx.
@@ -619,7 +619,7 @@
 	Keep Lines Together	Svázat řádky
 	Keep lines together	Svázat řádky
 	Keep Text Only	Zachovat pouze text
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Heslo si bezpečně uložte: bez něj dokument nikdo (včetně aplikace WordKoja) neotevře. Chcete-li heslo odebrat, ponechte obě pole prázdná.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Heslo si bezpečně uložte: bez něj dokument nikdo (včetně aplikace Koja Write) neotevře. Chcete-li heslo odebrat, ponechte obě pole prázdná.
 	Keep with Next	Svázat s následujícím
 	Keep with next	Svázat s následujícím
 	Keywords	Klíčová slova
@@ -628,7 +628,7 @@
 	Landscape	Na šířku
 	Language	Jazyk
 	{language} (no dictionary)	{language} (bez slovníku)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Pro jazyk {language} není nainstalován žádný pravopisný slovník, proto se nekontroluje. WordKoja hledá slovník Hunspell {name} ve složce WORDCRAFT_DICTIONARIES a na obvyklých místech v systému.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Pro jazyk {language} není nainstalován žádný pravopisný slovník, proto se nekontroluje. Koja Write hledá slovník Hunspell {name} ve složce WORDCRAFT_DICTIONARIES a na obvyklých místech v systému.
 	Large\nOperator	Velký\noperátor
 	Lasso	Laso
 	Last Column	Poslední sloupec
@@ -705,7 +705,7 @@
 	Merge Record #	Číslo slučovaného záznamu
 	Merged PRs	Sloučené PR
 	Mirrored	Zrcadlové
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team a přispěvatelé projektu WordKoja.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team a přispěvatelé projektu Koja Write.
 	Moderate	Střední
 	Modify Style	Upravit styl
 	Modify Table Style	Upravit styl tabulky
@@ -1343,7 +1343,7 @@
 	Word Left	O slovo vlevo
 	Word Right	O slovo vpravo
 	WordArt	WordArt
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	Slova
 	Words only	Pouze slova
 	Wrap Text	Obtékání textu
@@ -2335,7 +2335,7 @@ preview	Title	Ukázka
 	Word document	Dokument Word
 	All files	Všechny soubory
 	Recipient lists	Seznamy příjemců
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systémový dialog pro práci se soubory není k dispozici, proto WordKoja zobrazuje vlastní. Chcete-li používat systémový dialog, nainstalujte portál pro výběr souborů (například xdg-desktop-portal-gtk) nebo zenity.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systémový dialog pro práci se soubory není k dispozici, proto Koja Write zobrazuje vlastní. Chcete-li používat systémový dialog, nainstalujte portál pro výběr souborů (například xdg-desktop-portal-gtk) nebo zenity.
 	Up one level	O úroveň výš
 	Home folder	Domovská složka
 	{name} wasn't found.	Položka {name} nebyla nalezena.
@@ -2344,8 +2344,8 @@ preview	Title	Ukázka
 	Showing the first {count} items.	Zobrazuje se prvních {count} položek.
 	No items to show.	Žádné položky k zobrazení.
 	File name:	Název souboru:
-	Browse in WordKoja…	Procházet ve WordKojau…
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Otevřít soubor pomocí vlastního prohlížeče souborů WordKojau, když se systémový dialog pro práci se soubory nezobrazí.
+	Browse in Koja Write…	Procházet ve Koja Write-u…
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Otevřít soubor pomocí vlastního prohlížeče souborů Koja Write-u, když se systémový dialog pro práci se soubory nezobrazí.
 	Hide White Space	Skrýt prázdné místo
 	All pages	Všechny stránky
 	Current page	Aktuální stránka
@@ -2483,15 +2483,15 @@ preview	Title	Ukázka
 	Undo 1 Action	Vrátit 1 akci
 	Undo {n} Actions	Vrátit akce: {n}
 	Start-up	Spuštění
-	Show the Start screen when WordKoja starts	Při spuštění WordKojau zobrazit úvodní obrazovku
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Zapnuto: WordKoja se otevře na kartě Soubor › Domů s prázdným dokumentem, šablonami a nedávnými dokumenty. Vypnuto: otevře prázdný dokument.
-	Couldn't make WordKoja the default: {error}	WordKoja se nepodařilo nastavit jako výchozí: {error}
-	In Default apps, choose WordKoja for the document types you want it to open.	Ve Výchozích aplikacích vyberte WordKoja pro typy dokumentů, které má otevírat.
-	Make WordKoja the default for Word documents…	Nastavit WordKoja jako výchozí pro dokumenty Word…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	Soubory .docx, .doc, .rtf a .odt a šablony Wordu se od teď otevírají ve WordKojau.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Otevře Nastavení › Výchozí aplikace, kde zvolíte WordKoja pro .docx a další typy dokumentů.
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Chcete-li dokumenty Word otevírat ve WordKojau jako výchozí: vyberte jeden ve Finderu, zvolte Soubor › Informace, v části „Otevřít v aplikaci“ vyberte WordKoja a klikněte na „Změnit vše“.
-	WordKoja is now the default app for Word documents.	WordKoja je nyní výchozí aplikací pro dokumenty Word.
+	Show the Start screen when Koja Write starts	Při spuštění Koja Write-u zobrazit úvodní obrazovku
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Zapnuto: Koja Write se otevře na kartě Soubor › Domů s prázdným dokumentem, šablonami a nedávnými dokumenty. Vypnuto: otevře prázdný dokument.
+	Couldn't make Koja Write the default: {error}	Koja Write se nepodařilo nastavit jako výchozí: {error}
+	In Default apps, choose Koja Write for the document types you want it to open.	Ve Výchozích aplikacích vyberte Koja Write pro typy dokumentů, které má otevírat.
+	Make Koja Write the default for Word documents…	Nastavit Koja Write jako výchozí pro dokumenty Word…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	Soubory .docx, .doc, .rtf a .odt a šablony Wordu se od teď otevírají ve Koja Write-u.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Otevře Nastavení › Výchozí aplikace, kde zvolíte Koja Write pro .docx a další typy dokumentů.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Chcete-li dokumenty Word otevírat ve Koja Write-u jako výchozí: vyberte jeden ve Finderu, zvolte Soubor › Informace, v části „Otevřít v aplikaci“ vyberte Koja Write a klikněte na „Změnit vše“.
+	Koja Write is now the default app for Word documents.	Koja Write je nyní výchozí aplikací pro dokumenty Word.
 	Numerals:	Číslice:
 	Numerals	Číslice
 	Hindi	Hindské
@@ -2585,7 +2585,7 @@ preview	Title	Ukázka
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordKoja keeps your documents offline.	Výzkumník potřebuje online službu; WordKoja vaše dokumenty uchovává offline.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Výzkumník potřebuje online službu; Koja Write vaše dokumenty uchovává offline.
 	These settings will be used for new documents.	Tato nastavení se použijí pro nové dokumenty.
 	can't split at the first row	tabulku nelze rozdělit na prvním řádku
 	select two or more cells to merge	vyberte ke sloučení dvě nebo více buněk

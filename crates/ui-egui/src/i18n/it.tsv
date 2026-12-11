@@ -1,6 +1,6 @@
 # Italian (it) interface catalog. Columns, separated by a TAB:
 #   context <TAB> English source <TAB> translation
-#   context    empty (WordKoja uses no contexts yet)
+#   context    empty (Koja Write uses no contexts yet)
 #   source     the English text exactly as in the code (tl!(...), ribbon labels, command labels)
 #   escapes    \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns, and a
 #              trailing "…" in one needs one in the other.
@@ -8,7 +8,7 @@
 #
 # Standard Italian. Commands are second-person imperatives (Salva, Copia, Inserisci); second-person
 # text uses tu; labels use sentence case; decimals use a comma (1,5); product and format names stay
-# as they are (WordKoja, PDF, Markdown, MCP …).
+# as they are (Koja Write, PDF, Markdown, MCP …).
 # Feature names (ribbon tabs, groups and command names) use the names Italian word-processor users
 # already know, as AGENTS.md allows for feature names. Every other entry (descriptions, tooltips,
 # messages, dialog text) was written from the plain meaning of the English text in ordinary
@@ -19,7 +19,7 @@
 	1.5 Line Spacing	Interlinea 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Un elaboratore di testi gratuito e open source, scritto da zero in Rust.\nFa parte delle Crafting Apps del team Kojalytics.
 	About	Informazioni
-	About WordKoja	Informazioni su WordKoja
+	About Koja Write	Informazioni su Koja Write
 	Accept	Accetta
 	Accept All Changes	Accetta tutte le modifiche
 	Accept This Change	Accetta questa modifica
@@ -464,7 +464,7 @@
 	Landscape	Orizzontale
 	Language	Lingua
 	{language} (no dictionary)	{language} (nessun dizionario)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Non è installato alcun dizionario ortografico per {language}, quindi non viene controllata. WordKoja cerca il dizionario Hunspell {name} nella cartella WORDCRAFT_DICTIONARIES e nelle posizioni di sistema abituali.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Non è installato alcun dizionario ortografico per {language}, quindi non viene controllata. Koja Write cerca il dizionario Hunspell {name} nella cartella WORDCRAFT_DICTIONARIES e nelle posizioni di sistema abituali.
 	Lasso	Lazo
 	Last Column	Ultima colonna
 	Last commit	Ultimo commit
@@ -494,7 +494,7 @@
 	Link to Previous	Collega al precedente
 	Links	Collegamenti
 	Location: {path}	Percorso: {path}
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team e i collaboratori di WordKoja.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team e i collaboratori di Koja Write.
 	Macros	Macro
 	Mailings	Lettere
 	Manage Sources	Gestisci fonti
@@ -923,7 +923,7 @@
 	Word Right	Parola a destra
 	Word document (*.docx)	Documento Word (*.docx)
 	WordArt	WordArt
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	Parole
 	Words only	Solo parole
 	Wrap Text	Disponi testo
@@ -990,7 +990,7 @@
 	Stopped	Interrotto
 	Speed	Velocità
 	Normal speed	Velocità normale
-	AutoSave documents you have saved in WordKoja	Salva automaticamente i documenti che hai salvato in WordKoja
+	AutoSave documents you have saved in Koja Write	Salva automaticamente i documenti che hai salvato in Koja Write
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Salvataggio automatico non riuscito: {error}. Salva il documento per riattivare il salvataggio automatico.
 	Couldn't download {name}: {error}	Impossibile scaricare {name}: {error}
 	Do you want to save changes to {name}?	Vuoi salvare le modifiche a {name}?
@@ -1295,7 +1295,7 @@
 	The document will be saved with a password. Save it to protect it.	Il documento verrà salvato con una password. Salvalo per proteggerlo.
 	The password is removed. Save the document to keep the change.	La password è stata rimossa. Salva il documento per mantenere la modifica.
 	The passwords don't match.	Le password non corrispondono.
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Conserva la password in un luogo sicuro: senza di essa nessuno, nemmeno WordKoja, può aprire il documento. Lascia vuote entrambe le caselle per rimuovere la password.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Conserva la password in un luogo sicuro: senza di essa nessuno, nemmeno Koja Write, può aprire il documento. Lascia vuote entrambe le caselle per rimuovere la password.
 	Align Top Left	Allinea in alto a sinistra
 	Align Top Center	Allinea in alto al centro
 	Align Top Right	Allinea in alto a destra
@@ -2173,7 +2173,7 @@
 	Brackets	Parentesi quadre
 	Brackets with Separators	Parentesi con separatori
 	Breve	Breve
-	Browse in WordKoja…	Sfoglia in WordKoja…
+	Browse in Koja Write…	Sfoglia in Koja Write…
 	CONFIDENTIAL	RISERVATO
 	Cases (Three Conditions)	Casi (tre condizioni)
 	Cases (Two Conditions)	Casi (due condizioni)
@@ -2342,7 +2342,7 @@
 	On	Attivato
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Attivato: il cursore scorre nella nuova posizione quando scrivi o usi i tasti freccia, e il lampeggio sfuma. Disattivato: salta e lampeggia acceso e spento.
 	One half	Un mezzo
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Apri un file con il browser di WordKoja quando la finestra di dialogo dei file del sistema non compare.
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Apri un file con il browser di Koja Write quando la finestra di dialogo dei file del sistema non compare.
 	Operator Structures	Strutture di operatori
 	Operators	Operatori
 	Other Large Operators	Altri operatori grandi
@@ -2431,7 +2431,7 @@
 	Tangent formula	Formula della tangente
 	Text over Colon Equal	Testo sopra due punti uguale
 	Text over Equal	Testo sopra uguale
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	La finestra di dialogo dei file del sistema non è disponibile, quindi WordKoja mostra la sua. Per avere quella del sistema, installa un portale di selezione dei file (come xdg-desktop-portal-gtk) o zenity.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	La finestra di dialogo dei file del sistema non è disponibile, quindi Koja Write mostra la sua. Per avere quella del sistema, installa un portale di selezione dei file (come xdg-desktop-portal-gtk) o zenity.
 	This folder can't be read: {error}	Impossibile leggere questa cartella: {error}
 	Tilde	Tilde
 	Trigonometric Functions	Funzioni trigonometriche
@@ -2474,15 +2474,15 @@
 preview	Title	Esempio
 	Do Not Check Spelling or Grammar	Non controllare ortografia e grammatica
 	Start-up	Avvio
-	Show the Start screen when WordKoja starts	Mostra la schermata iniziale all'avvio di WordKoja
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Attivo: WordKoja si apre su File › Home, con un documento vuoto, i modelli e i documenti recenti. Disattivo: apre un documento vuoto.
-	Couldn't make WordKoja the default: {error}	Impossibile rendere WordKoja l'app predefinita: {error}
-	In Default apps, choose WordKoja for the document types you want it to open.	In App predefinite, scegli WordKoja per i tipi di documento che deve aprire.
-	Make WordKoja the default for Word documents…	Rendi WordKoja l'app predefinita per i documenti Word…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	D'ora in poi i file .docx, .doc, .rtf e .odt e i modelli di Word si aprono con WordKoja.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Apre Impostazioni › App predefinite, dove scegli WordKoja per .docx e gli altri tipi di documento.
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Per aprire i documenti Word con WordKoja per impostazione predefinita: selezionane uno nel Finder, scegli Archivio › Ottieni informazioni, scegli WordKoja in «Apri con», quindi fai clic su «Modifica tutto».
-	WordKoja is now the default app for Word documents.	WordKoja è ora l'app predefinita per i documenti Word.
+	Show the Start screen when Koja Write starts	Mostra la schermata iniziale all'avvio di Koja Write
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Attivo: Koja Write si apre su File › Home, con un documento vuoto, i modelli e i documenti recenti. Disattivo: apre un documento vuoto.
+	Couldn't make Koja Write the default: {error}	Impossibile rendere Koja Write l'app predefinita: {error}
+	In Default apps, choose Koja Write for the document types you want it to open.	In App predefinite, scegli Koja Write per i tipi di documento che deve aprire.
+	Make Koja Write the default for Word documents…	Rendi Koja Write l'app predefinita per i documenti Word…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	D'ora in poi i file .docx, .doc, .rtf e .odt e i modelli di Word si aprono con Koja Write.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Apre Impostazioni › App predefinite, dove scegli Koja Write per .docx e gli altri tipi di documento.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Per aprire i documenti Word con Koja Write per impostazione predefinita: selezionane uno nel Finder, scegli Archivio › Ottieni informazioni, scegli Koja Write in «Apri con», quindi fai clic su «Modifica tutto».
+	Koja Write is now the default app for Word documents.	Koja Write è ora l'app predefinita per i documenti Word.
 	Numerals:	Cifre:
 	Numerals	Cifre
 	Hindi	Hindi
@@ -2576,7 +2576,7 @@ preview	Title	Esempio
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordKoja keeps your documents offline.	Ricercatore richiede un servizio online; WordKoja mantiene i tuoi documenti offline.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Ricercatore richiede un servizio online; Koja Write mantiene i tuoi documenti offline.
 	These settings will be used for new documents.	Queste impostazioni verranno usate per i nuovi documenti.
 	can't split at the first row	impossibile dividere la tabella alla prima riga
 	select two or more cells to merge	seleziona due o più celle da unire
