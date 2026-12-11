@@ -520,6 +520,9 @@ pub fn status_bar(app: &mut WordApp, ui: &mut Ui) {
             }
             ui.horizontal_centered(|ui| {
                 ui.spacing_mut().item_spacing = vec2(14.0, 0.0);
+                // A phone-narrow window: the page number on the left and the view buttons and zoom
+                // steps on the right; the word count, language, zoom slider and Focus would overlap.
+                let narrow = ui.available_width() < 600.0;
                 let l = app.session.layout();
                 let page = if app.session.selects_whole_story() {
                     app.session.page_hint.min(l.pages.len().saturating_sub(1)) + 1
@@ -541,6 +544,7 @@ pub fn status_bar(app: &mut WordApp, ui: &mut Ui) {
                 {
                     let _ = app.run("ui.dialog", json!({"name": "goto"}));
                 }
+                if !narrow {
                 let words = app.cached_word_count();
                 // A selected picture/shape/text box isn't a text selection: show the total.
                 let wtxt = if app.session.sel.is_collapsed() || crate::objects::selected(app).is_some() {
@@ -590,6 +594,7 @@ pub fn status_bar(app: &mut WordApp, ui: &mut Ui) {
                 if app.session.doc.settings.track_changes {
                     st(ui, tl!("Track Changes: On"));
                 }
+                }
                 if app.session.prefs.overtype && st(ui, tl!("Overtype")).on_hover_text(tl!("Click to switch back to inserting")).clicked() {
                     let _ = app.run("text.overtype", json!({"value": false}));
                 }
@@ -626,7 +631,7 @@ pub fn status_bar(app: &mut WordApp, ui: &mut Ui) {
                     let mut v = if reading { app.session.view.read_zoom } else { app.canvas.scale / crate::canvas::PX_PER_PT };
                     let slider = egui::Slider::new(&mut v, if reading { 0.75..=1.5 } else { 0.1..=5.0 }).logarithmic(!reading).show_value(false);
                     ui.spacing_mut().slider_width = 110.0;
-                    if ui.add(slider).changed() {
+                    if !narrow && ui.add(slider).changed() {
                         let command = if reading { "view.readTextSize" } else { "view.zoom" };
                         let _ = app.run(command, json!({"value": (v * 100.0).round()}));
                     }
@@ -656,6 +661,10 @@ pub fn status_bar(app: &mut WordApp, ui: &mut Ui) {
                         if resp.on_hover_text(name).clicked() {
                             let _ = app.run(id, json!({}));
                         }
+                    }
+                    if narrow {
+                        controls_left = ui.min_rect().min.x;
+                        return;
                     }
                     ui.add_space(8.0);
                     let focus = tl!("Focus");

@@ -245,7 +245,9 @@ fn heading(ui: &mut Ui, s: &str) {
 
 fn template_tile(ui: &mut Ui, app: &mut WordApp, label: &str, template: &str) {
     let t = Tokens::get(ui.ctx());
-    ui.vertical(|ui| {
+    // Allocated straight in the row, so a wrapping row (a phone) moves a tile that doesn't fit
+    // to the next line (a child Ui takes the whole width and never wraps).
+    {
         // The thumbnail and its caption are one button named by the caption, so a screen reader
         // announces "Blank document, button" rather than unnamed text (#3176); the caption opens
         // the template too, as in Word.
@@ -290,7 +292,7 @@ fn template_tile(ui: &mut Ui, app: &mut WordApp, label: &str, template: &str) {
             app.ui.backstage = false;
             app.canvas.want_focus = true;
         }
-    });
+    }
 }
 
 /// The built-in templates in gallery order: display label and the `file.new` template id.

@@ -155,7 +155,9 @@ impl eframe::App for WebShell {
         }
     }
 
-    fn raw_input_hook(&mut self, _ctx: &egui::Context, raw: &mut egui::RawInput) {
+    fn raw_input_hook(&mut self, ctx: &egui::Context, raw: &mut egui::RawInput) {
+        crate::phone::announce_touch(raw);
+        crate::phone::two_finger_pan(ctx, raw);
         self.app.raw_input_hook(raw);
     }
 
