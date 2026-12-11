@@ -129,7 +129,12 @@ pub(crate) fn explain(app: &mut WordApp, id: &str, r: Result<Value, String>) -> 
     match r {
         Err(e) if is_paste(id) && e == "the clipboard is empty" => {
             let e = nothing_to_paste(app);
-            app.status(e.clone());
+            // The status bar speaks the interface's language; the command's answer stays as it is.
+            if e == "the clipboard is empty" {
+                app.status(tl!("The clipboard is empty."));
+            } else {
+                app.status(e.clone());
+            }
             Err(e)
         }
         r => r,
