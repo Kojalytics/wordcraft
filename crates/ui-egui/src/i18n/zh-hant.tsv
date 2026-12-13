@@ -6,7 +6,7 @@
 	1.5 Line Spacing	1.5 倍行距
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	一款以 Rust 從零開始撰寫的免費開源文書處理軟體。\n屬於 Kojalytics 團隊的 Crafting Apps 系列。
 	About	關於
-	About WordKoja	關於 WordKoja
+	About Koja Write	關於 Koja Write
 	Accept	接受
 	Accept All Changes	接受所有修訂
 	Accept This Change	接受此修訂
@@ -64,7 +64,7 @@
 	Automatic Table 1 (3 levels)	自動目錄 1（3 階層）
 	Automatic Table 2 (2 levels)	自動目錄 2（2 階層）
 	AutoSave	自動儲存
-	AutoSave documents you have saved in WordKoja	自動儲存在 WordKoja 中儲存過的文件
+	AutoSave documents you have saved in Koja Write	自動儲存在 Koja Write 中儲存過的文件
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	自動儲存失敗：{error}。重新儲存文件後將恢復自動儲存。
 	Balloons	註解方塊
 	Bottom Margin	下邊界
@@ -79,7 +79,7 @@
 	Color only	僅色彩
 	Compress punctuation at the start of a line	壓縮行首標點
 	Continue from previous section	接續前一節
-	Couldn't make WordKoja the default: {error}	無法將 WordKoja 設為預設應用程式：{error}
+	Couldn't make Koja Write the default: {error}	無法將 Koja Write 設為預設應用程式：{error}
 	Custom dictionary	自訂字典
 	Dark page (white text on black)	深色頁面（黑底白字）
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	拖出矩形以繪製表格，或拖出穿過儲存格的線條以分割儲存格。按 Esc 結束。
@@ -109,7 +109,7 @@
 	Inside:	內側：
 	Latin text font:	拉丁文字字型：
 	Left border	左框線
-	In Default apps, choose WordKoja for the document types you want it to open.	請在「預設應用程式」中，為要以 WordKoja 開啟的文件類型選擇 WordKoja。
+	In Default apps, choose Koja Write for the document types you want it to open.	請在「預設應用程式」中，為要以 Koja Write 開啟的文件類型選擇 Koja Write。
 	Left Margin	左邊界
 	Indents and Spacing	縮排和間距
 	Legal style numbering	正規形式編號
@@ -132,9 +132,9 @@
 	Number style for this level:	此層級的編號樣式：
 	Only for the selected text	僅針對所選文字
 	Outside border	外側框線
-	Make WordKoja the default for Word documents…	將 WordKoja 設為 Word 文件的預設應用程式…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	今後以 WordKoja 開啟 .docx、.doc、.rtf、.odt 檔案和 Word 範本。
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	開啟「設定 › 預設應用程式」，在其中為 .docx 及其他文件類型選擇 WordKoja。
+	Make Koja Write the default for Word documents…	將 Koja Write 設為 Word 文件的預設應用程式…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	今後以 Koja Write 開啟 .docx、.doc、.rtf、.odt 檔案和 Word 範本。
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	開啟「設定 › 預設應用程式」，在其中為 .docx 及其他文件類型選擇 Koja Write。
 	Overtype	取代
 	Overtype (typing replaces the characters after the caret)	取代（輸入的內容會取代插入點後的字元）
 	Page Number Format	頁碼格式
@@ -339,8 +339,8 @@
 	Delete Style	刪除樣式
 	Delete Table	刪除表格
 	Design	設計
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	若要預設以 WordKoja 開啟 Word 文件：在 Finder 中選取一份文件，選擇「檔案 › 取得資訊」，在「打開檔案的應用程式」中選擇 WordKoja，然後按一下「全部更改」。
-	WordKoja is now the default app for Word documents.	WordKoja 現在是 Word 文件的預設應用程式。
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	若要預設以 Koja Write 開啟 Word 文件：在 Finder 中選取一份文件，選擇「檔案 › 取得資訊」，在「打開檔案的應用程式」中選擇 Koja Write，然後按一下「全部更改」。
+	Koja Write is now the default app for Word documents.	Koja Write 現在是 Word 文件的預設應用程式。
 	development build	開發版本
 	Diagonal	斜向
 	Diamond	菱形
@@ -524,7 +524,7 @@
 	Landscape	橫向
 	Language	語言
 	{language} (no dictionary)	{language}（無字典）
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	未安裝{language}的拼字字典，因此不會檢查該語言。WordKoja 會在 WORDCRAFT_DICTIONARIES 資料夾和常見的系統位置尋找 Hunspell 字典 {name}。
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	未安裝{language}的拼字字典，因此不會檢查該語言。Koja Write 會在 WORDCRAFT_DICTIONARIES 資料夾和常見的系統位置尋找 Hunspell 字典 {name}。
 	Lasso	套索
 	Last Column	最後一欄
 	Last commit	最近提交
@@ -571,7 +571,7 @@
 	Merge Formatting	合併格式設定
 	Merged PRs	已合併的 PR
 	Mirrored	左右對稱
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0。著作權所有 (c) 2026 Kojalytics 團隊及 WordKoja 貢獻者。
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0。著作權所有 (c) 2026 Kojalytics 團隊及 Koja Write 貢獻者。
 	Moderate	中等
 	Modify Style	修改樣式
 	Modify…	修改…
@@ -980,7 +980,7 @@
 	Word Left	左移一個單字
 	Word Right	右移一個單字
 	WordArt	文字藝術師
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	字數
 	Words only	僅文字
 	Wrap Text	文繞圖
@@ -1367,7 +1367,7 @@
 	The document will be saved with a password. Save it to protect it.	文件將以密碼儲存。儲存文件以保護它。
 	The password is removed. Save the document to keep the change.	密碼已移除。儲存文件以保留此變更。
 	The passwords don't match.	兩次輸入的密碼不一致。
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	請妥善保管密碼：沒有密碼，任何人（包括 WordKoja）都無法開啟文件。兩個方塊都留空可移除密碼。
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	請妥善保管密碼：沒有密碼，任何人（包括 Koja Write）都無法開啟文件。兩個方塊都留空可移除密碼。
 
 # Interface text routed through translation (#313)
 	Align Top Left	靠上靠左對齊
@@ -1776,7 +1776,7 @@
 	Word document	Word 文件
 	All files	所有檔案
 	Recipient lists	收件者清單
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	系統檔案對話方塊無法使用，因此 WordKoja 顯示自己的對話方塊。若要使用系統對話方塊，請安裝檔案選擇器入口（例如 xdg-desktop-portal-gtk）或 zenity。
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	系統檔案對話方塊無法使用，因此 Koja Write 顯示自己的對話方塊。若要使用系統對話方塊，請安裝檔案選擇器入口（例如 xdg-desktop-portal-gtk）或 zenity。
 	Up one level	上移一層
 	Home folder	個人資料夾
 	{name} wasn't found.	找不到 {name}。
@@ -1784,8 +1784,8 @@
 	This folder can't be read: {error}	無法讀取此資料夾：{error}
 	Showing the first {count} items.	僅顯示前 {count} 個項目。
 	File name:	檔案名稱:
-	Browse in WordKoja…	在 WordKoja 中瀏覽…
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	當系統檔案對話方塊沒有出現時，使用 WordKoja 內建的瀏覽器開啟檔案。
+	Browse in Koja Write…	在 Koja Write 中瀏覽…
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	當系統檔案對話方塊沒有出現時，使用 Koja Write 內建的瀏覽器開啟檔案。
 	Hide White Space	隱藏空白
 	All pages	所有頁面
 	Current page	目前頁面
@@ -2169,8 +2169,8 @@
 	Number only, without the label's words	只要編號，不要標籤中的文字
 	Add whether it is above or below	註明位於上方還是下方
 	Start-up	啟動
-	Show the Start screen when WordKoja starts	啟動 WordKoja 時顯示開始畫面
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	開：WordKoja 開啟時顯示「檔案 › 常用」，其中有空白文件、範本和最近使用的文件。關：直接開啟空白文件。
+	Show the Start screen when Koja Write starts	啟動 Koja Write 時顯示開始畫面
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	開：Koja Write 開啟時顯示「檔案 › 常用」，其中有空白文件、範本和最近使用的文件。關：直接開啟空白文件。
 	Copy to	複製到
 
 # Document naming and account controls.
@@ -2201,7 +2201,7 @@
 	{name}   {height} × {width} mm	{name}   {height} × {width} 公釐
 	{width} × {height} mm	{width} × {height} 公釐
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}，{columns} × {rows}，{size}（{paper}）
-	Researcher needs an online service; WordKoja keeps your documents offline.	研究工具需要連線；WordKoja 會將您的文件保留在本機。
+	Researcher needs an online service; Koja Write keeps your documents offline.	研究工具需要連線；Koja Write 會將您的文件保留在本機。
 	These settings will be used for new documents.	這些設定將用於新文件。
 	can't split at the first row	無法在第一列處分割表格
 	select two or more cells to merge	請選取兩個以上的儲存格進行合併
