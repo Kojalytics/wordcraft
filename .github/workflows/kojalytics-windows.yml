@@ -153,7 +153,10 @@ jobs:
           if ($env:KOJA_APP_NAME -and $entry.DisplayName -ne $env:KOJA_APP_NAME) { throw "DisplayName '$($entry.DisplayName)' is not '$env:KOJA_APP_NAME'" }
           $dirs = @($entry.InstallLocation, (Join-Path $env:ProgramFiles $entry.DisplayName), (Join-Path $env:LOCALAPPDATA "Programs\$($entry.DisplayName)")) | Where-Object { $_ }
           $exe = $dirs | ForEach-Object { Join-Path $_ "$stem.exe" } | Where-Object { Test-Path $_ } | Select-Object -First 1
-          if (-not $exe) { throw "$stem.exe not found in $($dirs -join ', ')" }
+          # An app named as on kojalytics.com keeps its one-word install folder (Koja Write in WordKoja),
+          # which the launcher finds under the app's former name.
+          if (-not $exe) { $exe = Get-ChildItem $env:ProgramFiles, (Join-Path $env:LOCALAPPDATA Programs) -Directory -ErrorAction SilentlyContinue | ForEach-Object { Join-Path $_.FullName "$stem.exe" } | Where-Object { Test-Path $_ } | Select-Object -First 1 }
+          if (-not $exe) { throw "$stem.exe not found in $($dirs -join ', ') or another folder in Program Files" }
           $info = (Get-Item $exe).VersionInfo
           Write-Output "exe: $exe, company $($info.CompanyName), product $($info.ProductName) $($info.ProductVersion)"
           if ($info.CompanyName -ne 'Kojalytics') { throw "exe CompanyName is '$($info.CompanyName)', not Kojalytics" }

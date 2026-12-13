@@ -5,14 +5,14 @@
   <id>com.kojalytics.wordcraft</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT OR Apache-2.0</project_license>
-  <name>WordKoja</name>
+  <name>Koja Write</name>
   <summary>Write and design documents; open and save Word files</summary>
   <developer id="com.kojalytics">
     <name>Learning Machines LLC</name>
   </developer>
   <description>
     <p>
-      WordKoja is a fast, open-source word processor with a familiar ribbon: styles, tables, track changes, references, mail merge, and .docx, PDF, ODT, RTF, HTML and Markdown files. It can be driven by AI agents over MCP.
+      Koja Write is a fast, open-source word processor with a familiar ribbon: styles, tables, track changes, references, mail merge, and .docx, PDF, ODT, RTF, HTML and Markdown files. It can be driven by AI agents over MCP.
     </p>
   </description>
   <launchable type="desktop-id">com.kojalytics.wordcraft.desktop</launchable>
@@ -50,7 +50,7 @@
     <control>pointing</control>
     <control>tablet</control>
   </supports>
-  <!-- Document types WordKoja opens (#295), as in the desktop entry's MimeType=. -->
+  <!-- Document types Koja Write opens (#295), as in the desktop entry's MimeType=. -->
   <provides>
     <binary>wordcraft</binary>
     <mediatype>application/vnd.openxmlformats-officedocument.wordprocessingml.document</mediatype>

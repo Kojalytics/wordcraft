@@ -362,9 +362,9 @@ impl Bridge {
                 Ok(Value::Null)
             }
             "Document_importDocument" | "Document_exportDocument" => {
-                Err("WordKoja doesn't support Zotero's document transfer; the citations are already stored the way Word keeps them".into())
+                Err("Koja Write doesn't support Zotero's document transfer; the citations are already stored the way Word keeps them".into())
             }
-            m => Err(format!("WordKoja doesn't support {m}")),
+            m => Err(format!("Koja Write doesn't support {m}")),
         }
     }
 
