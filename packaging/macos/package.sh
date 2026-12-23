@@ -113,6 +113,18 @@ copy_font_licences "$APP/Contents/Resources"
 sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \
   -e "s/@BUILD_SHA@/${WORDCRAFT_BUILD_SHA:-unknown}/g" \
   "$HERE/Info.plist.in" >"$APP/Contents/Info.plist"
+# Finder, the Dock and Launchpad show the app's name; the bundle keeps its one-word file name.
+SHOWN="$(plutil -extract CFBundleDisplayName raw -o - "$APP/Contents/Info.plist")"
+FILE_NAME="$(basename "$APP" .app)"
+if [ "$SHOWN" != "$FILE_NAME" ]; then
+  plutil -replace CFBundleDisplayName -string "$FILE_NAME" "$APP/Contents/Info.plist"
+  plutil -replace LSHasLocalizedDisplayName -bool true "$APP/Contents/Info.plist"
+  for l in en de es fr it nl pt pt-BR pl cs hu tr ru ja ko zh-Hans zh-Hant; do
+    mkdir -p "$APP/Contents/Resources/$l.lproj"
+    printf '"CFBundleDisplayName" = "%s";\n"CFBundleName" = "%s";\n' "$SHOWN" "$SHOWN" \
+      >"$APP/Contents/Resources/$l.lproj/InfoPlist.strings"
+  done
+fi
 plutil -lint "$APP/Contents/Info.plist"
 printf 'APPL????' >"$APP/Contents/PkgInfo"
 
