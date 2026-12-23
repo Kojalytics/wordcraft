@@ -12,14 +12,14 @@
 # Clean room: every entry was written from the plain meaning of the English label in ordinary
 # computing vocabulary. No Microsoft Word (or other product) localisation, string table or
 # translated UI was consulted or copied; add entries the same way.
-# Product, format and technology names (WordKoja, PDF, Markdown, MCP …) stay as they are.
+# Product, format and technology names (Koja Write, PDF, Markdown, MCP …) stay as they are.
 
 	(no style)	(ingen stil)
 	(no suggestions)	(inga förslag)
 	1.5 Line Spacing	Radavstånd 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	En gratis ordbehandlare med öppen källkod, skriven från grunden i Rust.\nEn del av Crafting Apps från Kojalytics-teamet.
 	About	Om
-	About WordKoja	Om WordKoja
+	About Koja Write	Om Koja Write
 	Accept	Acceptera
 	Accept All Changes	Acceptera alla ändringar
 	Accept This Change	Acceptera den här ändringen
@@ -291,7 +291,7 @@
 	Copy	Kopiera
 	Copy Formatting	Kopiera formatering
 	Corrections	Korrigeringar
-	Couldn't make WordKoja the default: {error}	Det gick inte att göra WordKoja till standardprogram: {error}
+	Couldn't make Koja Write the default: {error}	Det gick inte att göra Koja Write till standardprogram: {error}
 	Count words in text boxes and notes	Räkna ord i textrutor, fotnoter och slutnoter
 	Cover Page	Försättsblad
 	Create	Skapa
@@ -471,7 +471,7 @@
 	Immersive	Fördjupning
 	Immersive Reader	Fördjupad läsning
 	Immersive\nReader	Fördjupad\nläsning
-	In Default apps, choose WordKoja for the document types you want it to open.	I Standardappar väljer du WordKoja för de dokumenttyper som den ska öppna.
+	In Default apps, choose Koja Write for the document types you want it to open.	I Standardappar väljer du Koja Write för de dokumenttyper som den ska öppna.
 	Increase Font Size	Öka teckenstorleken
 	Increase Indent	Öka indraget
 	Indent	Indrag
@@ -556,10 +556,10 @@
 	Link to Previous	Länka till föregående
 	Links	Länkar
 	Location: {path}	Plats: {path}
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Copyright (c) 2026 Kojalytics-teamet och WordKojas bidragsgivare.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 Kojalytics-teamet och Koja Write-s bidragsgivare.
 	Macros	Makron
 	Mailings	Utskick
-	Make WordKoja the default for Word documents…	Gör WordKoja till standardprogram för Word-dokument…
+	Make Koja Write the default for Word documents…	Gör Koja Write till standardprogram för Word-dokument…
 	Manage Sources	Hantera källor
 	Many pages	Många sidor
 	Margins	Marginaler
@@ -636,8 +636,8 @@
 	One Page	En sida
 	Open	Öppna
 	OpenDocument Text (*.odt)	OpenDocument-text (*.odt)
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	Öppnar .docx-, .doc-, .rtf- och .odt-filer och Word-mallar med WordKoja från och med nu.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Öppnar Inställningar › Standardappar, där du väljer WordKoja för .docx och de andra dokumenttyperna.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	Öppnar .docx-, .doc-, .rtf- och .odt-filer och Word-mallar med Koja Write från och med nu.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Öppnar Inställningar › Standardappar, där du väljer Koja Write för .docx och de andra dokumenttyperna.
 	Optional Hyphen	Mjukt bindestreck
 	Copyright Sign	Copyrighttecken
 	Ellipsis	Ellips
@@ -952,7 +952,7 @@
 	Tight	Tät
 	TOC Heading	Innehållsrubrik
 	TOC {n}	Innehåll {n}
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Så här öppnar du Word-dokument med WordKoja som standard: markera ett dokument i Finder, välj Arkiv › Hämta info, välj WordKoja under Öppna med och klicka sedan på Ändra alla.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Så här öppnar du Word-dokument med Koja Write som standard: markera ett dokument i Finder, välj Arkiv › Hämta info, välj Koja Write under Öppna med och klicka sedan på Ändra alla.
 	Top Border	Övre kantlinje
 	Top Margin	Övre marginal
 	Top of Page	Överst på sidan
@@ -1016,8 +1016,8 @@
 	Word document (*.docx)	Word-dokument (*.docx)
 	Word XML Document (*.xml)	Word XML-dokument (*.xml)
 	WordArt	WordArt
-	WordKoja	WordKoja
-	WordKoja is now the default app for Word documents.	WordKoja är nu standardprogram för Word-dokument.
+	Koja Write	Koja Write
+	Koja Write is now the default app for Word documents.	Koja Write är nu standardprogram för Word-dokument.
 	Words	Ord
 	Words only	Bara ord
 	Wrap Text	Textombrytning
@@ -1086,7 +1086,7 @@
 	Stopped	Stoppad
 	Speed	Hastighet
 	Normal speed	Normal hastighet
-	AutoSave documents you have saved in WordKoja	Autospara dokument som du har sparat i WordKoja
+	AutoSave documents you have saved in Koja Write	Autospara dokument som du har sparat i Koja Write
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Autospara misslyckades: {error}. Spara dokumentet för att slå på Autospara igen.
 	Couldn't download {name}: {error}	Det gick inte att ladda ner {name}: {error}
 	Do you want to save changes to {name}?	Vill du spara ändringarna i {name}?
@@ -1395,7 +1395,7 @@
 	The document will be saved with a password. Save it to protect it.	Dokumentet sparas med lösenord. Spara det för att skydda det.
 	The password is removed. Save the document to keep the change.	Lösenordet är borttaget. Spara dokumentet för att behålla ändringen.
 	The passwords don't match.	Lösenorden stämmer inte överens.
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Förvara lösenordet på ett säkert ställe: utan det kan ingen, inte heller WordKoja, öppna dokumentet. Lämna båda rutorna tomma för att ta bort lösenordet.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Förvara lösenordet på ett säkert ställe: utan det kan ingen, inte heller Koja Write, öppna dokumentet. Lämna båda rutorna tomma för att ta bort lösenordet.
 
 # Interface text routed through translation (#313)
 	Align Top Left	Justera uppe till vänster
@@ -1795,7 +1795,7 @@
 	Word document	Word-dokument
 	All files	Alla filer
 	Recipient lists	Mottagarlistor
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemets fildialogruta är inte tillgänglig, så WordKoja visar sin egen. Installera en filväljarportal (till exempel xdg-desktop-portal-gtk) eller zenity för att få systemets dialogruta.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemets fildialogruta är inte tillgänglig, så Koja Write visar sin egen. Installera en filväljarportal (till exempel xdg-desktop-portal-gtk) eller zenity för att få systemets dialogruta.
 	Up one level	Upp en nivå
 	Home folder	Hemmapp
 	{name} wasn't found.	{name} hittades inte.
@@ -1804,8 +1804,8 @@
 	Showing the first {count} items.	Visar de första {count} objekten.
 	No items to show.	Inga objekt att visa.
 	File name:	Filnamn:
-	Browse in WordKoja…	Bläddra i WordKoja…
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Öppna en fil med WordKojas egen filbläddrare när systemets fildialogruta inte visas.
+	Browse in Koja Write…	Bläddra i Koja Write…
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Öppna en fil med Koja Write-s egen filbläddrare när systemets fildialogruta inte visas.
 	Hide White Space	Dölj tomrum
 	All pages	Alla sidor
 	Current page	Aktuell sida
@@ -2466,8 +2466,8 @@ preview	Title	Titel
 	Region:	Region:
 	Automatic ({region})	Automatisk ({region})
 	Start-up	Start
-	Show the Start screen when WordKoja starts	Visa startskärmen när WordKoja startar
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	På: WordKoja öppnas på Arkiv › Start, med ett tomt dokument, mallarna och dina senaste dokument. Av: ett tomt dokument öppnas.
+	Show the Start screen when Koja Write starts	Visa startskärmen när Koja Write startar
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	På: Koja Write öppnas på Arkiv › Start, med ett tomt dokument, mallarna och dina senaste dokument. Av: ett tomt dokument öppnas.
 
 # Strings the Spanish catalog lacks: paper sizes, citation and table styles, list levels and
 # proofing messages.
@@ -2518,7 +2518,7 @@ preview	Title	Titel
 	Edit Document	Redigera dokument
 	Go to what:	Gå till:
 	Reading Mode	Läsläge
-	Researcher needs an online service; WordKoja keeps your documents offline.	Efterforska kräver en onlinetjänst; WordKoja håller dina dokument offline.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Efterforska kräver en onlinetjänst; Koja Write håller dina dokument offline.
 	Suggested	Förslag
 	Text size	Textstorlek
 	These settings will be used for new documents.	De här inställningarna används för nya dokument.
@@ -2563,7 +2563,7 @@ preview	Title	Titel
 	Hidden bookmarks	Dolda bokmärken
 	Sort by:	Sortera efter:
 	{language} (no dictionary)	{language} (ingen ordlista)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Ingen stavningsordlista för {language} är installerad, så språket kontrolleras inte. WordKoja letar efter Hunspell-ordlistan {name} i mappen WORDCRAFT_DICTIONARIES och på systemets vanliga platser.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Ingen stavningsordlista för {language} är installerad, så språket kontrolleras inte. Koja Write letar efter Hunspell-ordlistan {name} i mappen WORDCRAFT_DICTIONARIES och på systemets vanliga platser.
 	Word 2003 XML Document (*.xml)	Word 2003 XML-dokument (*.xml)
 	Type Character Code	Skriv teckenkod
 	Auto ({percent}%)	Automatisk ({percent} %)

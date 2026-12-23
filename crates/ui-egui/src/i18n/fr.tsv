@@ -14,7 +14,7 @@
 	1.5 Line Spacing	Interligne 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Un traitement de texte gratuit et open source, écrit de zéro en Rust.\nPartie de la suite Crafting Apps de l’équipe Kojalytics.
 	About	À propos
-	About WordKoja	À propos de WordKoja
+	About Koja Write	À propos de Koja Write
 	Accept	Accepter
 	Accept All Changes	Accepter toutes les modifications
 	Accept This Change	Accepter cette modification
@@ -480,7 +480,7 @@
 	Landscape	Paysage
 	Language	Langue
 	{language} (no dictionary)	{language} (pas de dictionnaire)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordKoja looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Aucun dictionnaire orthographique pour {language} n'est installé, la langue n'est donc pas vérifiée. WordKoja cherche le dictionnaire Hunspell {name} dans le dossier WORDCRAFT_DICTIONARIES et aux emplacements système habituels.
+	No spelling dictionary for {language} is installed, so it isn't checked. Koja Write looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Aucun dictionnaire orthographique pour {language} n'est installé, la langue n'est donc pas vérifiée. Koja Write cherche le dictionnaire Hunspell {name} dans le dossier WORDCRAFT_DICTIONARIES et aux emplacements système habituels.
 	Lasso	Lasso
 	Last Column	Dernière colonne
 	Last commit	Dernier commit
@@ -527,7 +527,7 @@
 	Merge Formatting	Fusionner la mise en forme
 	Merged PRs	PR fusionnées
 	Mirrored	Miroir
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordKoja contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team et les contributeurs de WordKoja.
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team et les contributeurs de Koja Write.
 	Moderate	Modérées
 	Modify Style	Modifier le style
 	Modify…	Modifier…
@@ -937,7 +937,7 @@
 	Word Left	Mot vers la gauche
 	Word Right	Mot vers la droite
 	WordArt	WordArt
-	WordKoja	WordKoja
+	Koja Write	Koja Write
 	Words	Mots
 	Words only	Mots uniquement
 	Wrap Text	Habillage du texte
@@ -998,7 +998,7 @@
 	Stopped	Arrêté
 	Speed	Vitesse
 	Normal speed	Vitesse normale
-	AutoSave documents you have saved in WordKoja	Enregistrement automatique des documents que vous avez enregistrés dans WordKoja
+	AutoSave documents you have saved in Koja Write	Enregistrement automatique des documents que vous avez enregistrés dans Koja Write
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Échec de l’enregistrement automatique : {error}. Enregistrez le document pour réactiver l’enregistrement automatique.
 	Couldn't download {name}: {error}	Impossible de télécharger {name} : {error}
 	Do you want to save changes to {name}?	Voulez-vous enregistrer les modifications apportées à {name} ?
@@ -1303,7 +1303,7 @@
 	The document will be saved with a password. Save it to protect it.	Le document sera enregistré avec un mot de passe. Enregistrez-le pour le protéger.
 	The password is removed. Save the document to keep the change.	Le mot de passe est supprimé. Enregistrez le document pour conserver cette modification.
 	The passwords don't match.	Les mots de passe ne correspondent pas.
-	Keep the password somewhere safe: without it nobody, WordKoja included, can open the document. Leave both boxes empty to remove the password.	Conservez le mot de passe en lieu sûr : sans lui, personne, WordKoja inclus, ne peut ouvrir le document. Laissez les deux zones vides pour supprimer le mot de passe.
+	Keep the password somewhere safe: without it nobody, Koja Write included, can open the document. Leave both boxes empty to remove the password.	Conservez le mot de passe en lieu sûr : sans lui, personne, Koja Write inclus, ne peut ouvrir le document. Laissez les deux zones vides pour supprimer le mot de passe.
 	Align Top Left	Aligner en haut à gauche
 	Align Top Center	Aligner en haut au centre
 	Align Top Right	Aligner en haut à droite
@@ -1984,7 +1984,7 @@
 	Word document	Document Word
 	All files	Tous les fichiers
 	Recipient lists	Listes de destinataires
-	The system file dialog isn't available, so WordKoja shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	La boîte de dialogue de fichiers du système n’est pas disponible, WordKoja affiche donc la sienne. Pour utiliser celle du système, installez un portail de sélection de fichiers (comme xdg-desktop-portal-gtk) ou zenity.
+	The system file dialog isn't available, so Koja Write shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	La boîte de dialogue de fichiers du système n’est pas disponible, Koja Write affiche donc la sienne. Pour utiliser celle du système, installez un portail de sélection de fichiers (comme xdg-desktop-portal-gtk) ou zenity.
 	Up one level	Dossier parent
 	Home folder	Dossier personnel
 	{name} wasn't found.	{name} est introuvable.
@@ -1992,8 +1992,8 @@
 	This folder can't be read: {error}	Impossible de lire ce dossier : {error}
 	Showing the first {count} items.	Affichage des {count} premiers éléments.
 	File name:	Nom du fichier :
-	Browse in WordKoja…	Parcourir dans WordKoja…
-	Open a file with WordKoja's own browser when the system file dialog doesn't appear.	Ouvrir un fichier avec le navigateur de fichiers intégré à WordKoja lorsque la boîte de dialogue de fichiers du système n’apparaît pas.
+	Browse in Koja Write…	Parcourir dans Koja Write…
+	Open a file with Koja Write's own browser when the system file dialog doesn't appear.	Ouvrir un fichier avec le navigateur de fichiers intégré à Koja Write lorsque la boîte de dialogue de fichiers du système n’apparaît pas.
 	Hide White Space	Masquer les espaces blancs
 	All pages	Toutes les pages
 	Current page	Page actuelle
@@ -2092,13 +2092,13 @@
 	Use "an" before a vowel sound	Utiliser « an » devant un son voyelle
 	Use "a" before a consonant sound	Utiliser « a » devant un son consonne
 	The spelling and grammar check is complete.	La vérification de l’orthographe et de la grammaire est terminée.
-	Couldn't make WordKoja the default: {error}	Impossible de faire de WordKoja l’application par défaut : {error}
-	In Default apps, choose WordKoja for the document types you want it to open.	Dans Applications par défaut, choisissez WordKoja pour les types de documents qu’il doit ouvrir.
-	Make WordKoja the default for Word documents…	Faire de WordKoja l’application par défaut pour les documents Word…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordKoja from now on.	Ouvre désormais les fichiers .docx, .doc, .rtf et .odt ainsi que les modèles Word avec WordKoja.
-	Opens Settings › Default apps, where you choose WordKoja for .docx and the other document types.	Ouvre Paramètres › Applications par défaut, où vous choisissez WordKoja pour .docx et les autres types de documents.
-	To open Word documents with WordKoja by default: select one in Finder, choose File › Get Info, pick WordKoja under Open with, then click Change All.	Pour ouvrir les documents Word avec WordKoja par défaut : sélectionnez-en un dans le Finder, choisissez Fichier › Lire les informations, choisissez WordKoja sous « Ouvrir avec », puis cliquez sur « Tout modifier ».
-	WordKoja is now the default app for Word documents.	WordKoja est désormais l’application par défaut pour les documents Word.
+	Couldn't make Koja Write the default: {error}	Impossible de faire de Koja Write l’application par défaut : {error}
+	In Default apps, choose Koja Write for the document types you want it to open.	Dans Applications par défaut, choisissez Koja Write pour les types de documents qu’il doit ouvrir.
+	Make Koja Write the default for Word documents…	Faire de Koja Write l’application par défaut pour les documents Word…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with Koja Write from now on.	Ouvre désormais les fichiers .docx, .doc, .rtf et .odt ainsi que les modèles Word avec Koja Write.
+	Opens Settings › Default apps, where you choose Koja Write for .docx and the other document types.	Ouvre Paramètres › Applications par défaut, où vous choisissez Koja Write pour .docx et les autres types de documents.
+	To open Word documents with Koja Write by default: select one in Finder, choose File › Get Info, pick Koja Write under Open with, then click Change All.	Pour ouvrir les documents Word avec Koja Write par défaut : sélectionnez-en un dans le Finder, choisissez Fichier › Lire les informations, choisissez Koja Write sous « Ouvrir avec », puis cliquez sur « Tout modifier ».
+	Koja Write is now the default app for Word documents.	Koja Write est désormais l’application par défaut pour les documents Word.
 	Numerals:	Chiffres :
 	Numerals	Chiffres
 	Hindi	Hindi
@@ -2152,8 +2152,8 @@
 	Undo 1 Action	Annuler 1 action
 	Undo {n} Actions	Annuler {n} actions
 	Start-up	Démarrage
-	Show the Start screen when WordKoja starts	Afficher l'écran d'accueil au démarrage de WordKoja
-	On: WordKoja opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Activé : WordKoja s'ouvre sur Fichier › Accueil, avec un document vierge, les modèles et vos documents récents. Désactivé : il ouvre un document vierge.
+	Show the Start screen when Koja Write starts	Afficher l'écran d'accueil au démarrage de Koja Write
+	On: Koja Write opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Activé : Koja Write s'ouvre sur Fichier › Accueil, avec un document vierge, les modèles et vos documents récents. Désactivé : il ouvre un document vierge.
 	Correct TWo INitial CApitals	Corriger DEux MAjuscules EN début de mot
 	Correct accidental usage of cAPS LOCK key	Corriger l’utilisation accidentelle de la touche vERR. mAJ
 	Region:	Région :
@@ -2207,7 +2207,7 @@
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordKoja keeps your documents offline.	Chercheur nécessite un service en ligne ; WordKoja garde vos documents hors ligne.
+	Researcher needs an online service; Koja Write keeps your documents offline.	Chercheur nécessite un service en ligne ; Koja Write garde vos documents hors ligne.
 	These settings will be used for new documents.	Ces paramètres seront utilisés pour les nouveaux documents.
 	can't split at the first row	impossible de fractionner le tableau à la première ligne
 	select two or more cells to merge	sélectionnez au moins deux cellules à fusionner

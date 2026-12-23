@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=WordKoja
+Name=Koja Write
 GenericName=Word Processor
 Comment=Write and design documents; open and save Word files
 Exec=wordcraft %F

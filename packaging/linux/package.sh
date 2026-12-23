@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build and package WordKoja for Linux (<arch> is x86_64 or aarch64, or riscv64 when cross-compiling):
+# Build and package Koja Write for Linux (<arch> is x86_64 or aarch64, or riscv64 when cross-compiling):
 #
 #   $DIST/wordcraft-<version>-linux-<arch>.AppImage  any distro with glibc >= the build host's
 #   $DIST/wordcraft-<version>-linux-<arch>.AppImage.zsync  delta updates (needs zsyncmake)
@@ -37,10 +37,10 @@ case "$ARCH" in
   aarch64 | arm64) ARCH=aarch64; DEB_ARCH=arm64 ;;
   *) echo "unsupported architecture $ARCH" >&2; exit 2 ;;
 esac
-export WORDCRAFT_MAINTAINER="${WORDCRAFT_MAINTAINER:-WordKoja maintainers <wordcraft@storyteller.ai>}"
+export WORDCRAFT_MAINTAINER="${WORDCRAFT_MAINTAINER:-Koja Write maintainers <wordcraft@storyteller.ai>}"
 BASENAME="wordcraft-$VERSION-linux-$ARCH"
 
-echo "==> WordKoja $VERSION for Linux $ARCH ($FORMATS)"
+echo "==> Koja Write $VERSION for Linux $ARCH ($FORMATS)"
 
 if [ "$SKIP_BUILD" = 0 ]; then
   if [ -n "${CROSS_TARGET:-}" ]; then

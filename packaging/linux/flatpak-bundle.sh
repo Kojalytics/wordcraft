@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Repackage a WordKoja Linux tarball as a single-file Flatpak bundle:
+# Repackage a Koja Write Linux tarball as a single-file Flatpak bundle:
 #
 #   $DIST/wordcraft-<version>-linux-<arch>.flatpak
 #
@@ -43,7 +43,7 @@ for tool in flatpak flatpak-builder; do
   command -v "$tool" >/dev/null || { echo "error: $tool not found (apt install flatpak flatpak-builder librsvg2-common)" >&2; exit 1; }
 done
 
-echo "==> WordKoja $VERSION Flatpak bundle for $ARCH from $(basename "$TARBALL")"
+echo "==> Koja Write $VERSION Flatpak bundle for $ARCH from $(basename "$TARBALL")"
 
 WORK="$CARGO_TARGET_DIR/flatpak-bundle"
 rm -rf "$WORK"

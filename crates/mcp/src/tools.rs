@@ -57,7 +57,7 @@ pub fn tool_definitions() -> Value {
         tool(
             "list_commands",
             "List commands",
-            "Every WordKoja command: id, label, ribbon location, shortcut and params. Filter with `query`.",
+            "Every Koja Write command: id, label, ribbon location, shortcut and params. Filter with `query`.",
             obj(json!({"query": s("Case-insensitive filter on id/label/location")}), &[]),
             true
         ),
@@ -128,8 +128,8 @@ pub fn tool_definitions() -> Value {
             obj(json!({"page": n("1-based page"), "scale": n("Pixels per point (default 1)")}), &[]),
             true
         ),
-        tool("parity", "Feature parity", "WordKoja's command coverage of the word-processor feature catalog.", obj(json!({}), &[]), true),
-        tool("screenshot", "Screenshot app", "Screenshot of the whole WordKoja window (desktop app only).", obj(json!({}), &[]), true),
+        tool("parity", "Feature parity", "Koja Write's command coverage of the word-processor feature catalog.", obj(json!({}), &[]), true),
+        tool("screenshot", "Screenshot app", "Screenshot of the whole Koja Write window (desktop app only).", obj(json!({}), &[]), true),
         tool(
             "click",
             "Click",

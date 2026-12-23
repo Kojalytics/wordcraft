@@ -55,7 +55,7 @@ else
   warn "macOS: APPLE_ID / APPLE_PASSWORD / APPLE_TEAM_ID incomplete; signed but not notarized"
 fi
 
-echo "==> WordKoja $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
+echo "==> Koja Write $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
 
 # ---- build -------------------------------------------------------------------------------------
 if [ "$SKIP_BUILD" = 0 ]; then
@@ -113,6 +113,18 @@ copy_font_licences "$APP/Contents/Resources"
 sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \
   -e "s/@BUILD_SHA@/${WORDCRAFT_BUILD_SHA:-unknown}/g" \
   "$HERE/Info.plist.in" >"$APP/Contents/Info.plist"
+# Finder, the Dock and Launchpad show the app's name; the bundle keeps its one-word file name.
+SHOWN="$(plutil -extract CFBundleDisplayName raw -o - "$APP/Contents/Info.plist")"
+FILE_NAME="$(basename "$APP" .app)"
+if [ "$SHOWN" != "$FILE_NAME" ]; then
+  plutil -replace CFBundleDisplayName -string "$FILE_NAME" "$APP/Contents/Info.plist"
+  plutil -replace LSHasLocalizedDisplayName -bool true "$APP/Contents/Info.plist"
+  for l in en de es fr it nl pt pt-BR pl cs hu tr ru ja ko zh-Hans zh-Hant; do
+    mkdir -p "$APP/Contents/Resources/$l.lproj"
+    printf '"CFBundleDisplayName" = "%s";\n"CFBundleName" = "%s";\n' "$SHOWN" "$SHOWN" \
+      >"$APP/Contents/Resources/$l.lproj/InfoPlist.strings"
+  done
+fi
 plutil -lint "$APP/Contents/Info.plist"
 printf 'APPL????' >"$APP/Contents/PkgInfo"
 
@@ -166,7 +178,7 @@ hdiutil_retry() {
 # (Finder location -1,-1), so the signed app failed `codesign --verify --deep --strict` inside the
 # mounted DMG and after copying it out (#525). The volume name has no version: .DS_Store finds the
 # background through an alias that includes it.
-hdiutil_retry create -srcfolder "$STAGE" -volname "WordKoja" -fs HFS+ -format UDZO \
+hdiutil_retry create -srcfolder "$STAGE" -volname "Koja Write" -fs HFS+ -format UDZO \
   -imagekey zlib-level=9 -ov "$DMG"
 sign "$DMG"
 codesign --verify --strict --verbose=2 "$DMG"

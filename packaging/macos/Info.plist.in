@@ -7,9 +7,9 @@
   <key>CFBundleDevelopmentRegion</key>
   <string>en</string>
   <key>CFBundleDisplayName</key>
-  <string>WordKoja</string>
+  <string>Koja Write</string>
   <key>CFBundleName</key>
-  <string>WordKoja</string>
+  <string>Koja Write</string>
   <key>CFBundleExecutable</key>
   <string>WordKoja</string>
   <key>CFBundleIdentifier</key>
@@ -43,9 +43,9 @@
   <key>NSRequiresAquaSystemAppearance</key>
   <false/>
   <key>NSHumanReadableCopyright</key>
-  <string>Copyright © the WordKoja authors. MIT OR Apache-2.0.</string>
+  <string>Copyright © the Koja Write authors. MIT OR Apache-2.0.</string>
 
-  <!-- Documents WordKoja opens (system type declarations). -->
+  <!-- Documents Koja Write opens (system type declarations). -->
   <key>CFBundleDocumentTypes</key>
   <array>
     <dict>

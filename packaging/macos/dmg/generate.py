@@ -24,7 +24,7 @@ from PIL import Image, ImageCms
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Keep in sync with package.sh (volume name) and README.md (layout).
-VOLUME = "WordKoja"
+VOLUME = "Koja Write"
 WIDTH, HEIGHT = 660, 400  # window content, pt; the background's 1x size
 TITLE_BAR = 32
 ICON_SIZE = 128
@@ -69,7 +69,7 @@ def write_tiff(svg, out):
         )
     two.encoderinfo = {"dpi": (144, 144)}  # the rest as the first page
     # Opaque 16-colour palette, Deflate: the artwork is three inks plus antialiasing, and a palette
-    # keeps the file under ~100 KB (repository assets must stay small). As PhotoKoja's.
+    # keeps the file under ~100 KB (repository assets must stay small). As Koja Photo's.
     one.save(
         out,
         "TIFF",
